@@ -17,7 +17,7 @@ function App() {
           <Section id="about" title={"About me"}>
               <div className={"flex flex-col items-center gap-6"}>
                   <img
-                      src={"/src/images/personal_pic.jpg"}
+                      src={"/personal_pic.jpg"}
                       alt={"proofile"}
                       className={"size-40 rounded-2xl object-cover ring-2 ring-neutral-800"}
                   />
